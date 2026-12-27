@@ -1,6 +1,6 @@
 {
   "name": "openfox-opencode-free",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "description": "OpenCode free models provider plugin for OpenFox",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -20,7 +20,7 @@
     "entry": "./dist/index.js",
     "displayName": "OpenCode Free",
     "description": "Use all free models available on OpenCode with automatic updates and live notifications.\n<span class=\"text-accent-error font-medium\">⚠️ Using this plugin violates Google's Terms of Service.</span>",
-    "icon": "https://opencode.ai/_build/assets/preview-opencode-logo-dark-ZBwNGoYp.png",
+    "icon": "https://opencode.ai/favicon.ico",
     "capabilities": [
       "presets",
       "settings",
